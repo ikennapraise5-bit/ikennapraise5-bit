@@ -9,15 +9,19 @@ I'm just getting started on this journey of building cool things, exploring syst
 - Learning how modern software actually works under the hood
 - AI, open source, and creating things that make people go "whoa"
 
-### 💻 Featured Projects
+### 💻 My Repositories
 
-| Project | Description |
-|---------|-------------|
-| [**mini-kernel-debugger**](https://github.com/ikennapraise5-bit/mini-kernel-debugger) | A working mini Linux kernel debugger inspired by the real `samples/kdb/kdb_hello.c` from Linus Torvalds' tree |
-| [**awesome-learning**](https://github.com/ikennapraise5-bit/awesome-learning) | My personal notes, resources, and experiments |
+| Repository | Description |
+|------------|-------------|
+| [**mini-kernel-debugger**](https://github.com/ikennapraise5-bit/mini-kernel-debugger) | Working mini Linux kernel debugger inspired by real `samples/kdb/kdb_hello.c` |
+| [**awesome-learning**](https://github.com/ikennapraise5-bit/awesome-learning) | Personal learning notes, resources & experiments |
+| [**portfolio**](https://github.com/ikennapraise5-bit/portfolio) | Personal portfolio website & project showcase |
+| [**scripts**](https://github.com/ikennapraise5-bit/scripts) | Useful scripts and small utilities |
+| [**dotfiles**](https://github.com/ikennapraise5-bit/dotfiles) | Configuration files and dev environment setup |
+| [**notes**](https://github.com/ikennapraise5-bit/notes) | Quick notes, ideas, and knowledge dumps |
 
 ### 💡 Fun fact
-This entire GitHub presence (including the mini-kernel project) was set up and populated with the help of **Grok** while exploring the live Linux kernel source tree.
+This entire GitHub presence (profile, multiple repos, content, and even issues) was set up and populated with the help of **Grok** while exploring the live Linux kernel source tree.
 
 ---
 
